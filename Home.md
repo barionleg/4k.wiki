@@ -6,6 +6,8 @@ https://barionleg.github.io/4k/index.html
 
 ![image](https://github.com/user-attachments/assets/0933b38b-560e-4a83-ab2c-0b77ac46b58b)
 
+https://docs.oracle.com/cloud/help/ru/content-cloud/CECSA/GUID-7EE12E9A-89E4-4255-A0BA-F64E7E5FC0FF.htm
+
 
 https://github.com/barionleg/4k/search?l=html
 
